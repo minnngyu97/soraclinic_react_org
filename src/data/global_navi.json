@@ -1,0 +1,38 @@
+{
+  "kr": {
+    "menu": [
+      { "text": "홈", "to": "/kr" },
+      { "text": "소개", "to": "/kr/about" },
+      { "text": "서비스", "to": "/kr/services" },
+      { "text": "문의하기", "to": "/kr/contact" }
+    ],
+    "langButtons": [
+      { "text": "EN", "to": "/en", "lang": "en" },
+      { "text": "CN", "to": "/cn", "lang": "cn" }
+    ]
+  },
+  "en": {
+    "menu": [
+      { "text": "Home", "to": "/en" },
+      { "text": "About", "to": "/en/about" },
+      { "text": "Services", "to": "/en/services" },
+      { "text": "Contact", "to": "/en/contact" }
+    ],
+    "langButtons": [
+      { "text": "KR", "to": "/kr", "lang": "kr" },
+      { "text": "CN", "to": "/cn", "lang": "cn" }
+    ]
+  },
+  "cn": {
+    "menu": [
+      { "text": "首页", "to": "/cn" },
+      { "text": "关于我们", "to": "/cn/about" },
+      { "text": "服务", "to": "/cn/services" },
+      { "text": "联系", "to": "/cn/contact" }
+    ],
+    "langButtons": [
+      { "text": "KR", "to": "/kr", "lang": "kr" },
+      { "text": "EN", "to": "/en", "lang": "en" }
+    ]
+  }
+}
